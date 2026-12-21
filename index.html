@@ -1,54 +1,20 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>距離量尺規｜Android App 下載</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103e32"><meta name="description" content="呂文斌工作室｜距離量尺規 Android App 下載與操作示範。">
+<title>距離量尺規｜呂文斌工作室</title>
 <style>
-:root{color-scheme:light dark;--bg:#f2c230;--ink:#17202a;--paper:#fffdf5}
-@media (prefers-color-scheme:dark){:root{--bg:#17202a;--ink:#f6e7b0;--paper:#222e3b}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.8 "Noto Sans TC","Microsoft JhengHei",sans-serif}
-.ruler{height:44px;background:
- repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 50px) top/100% 30px no-repeat,
- repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 10px) top/100% 15px no-repeat}
-main{max-width:40rem;margin:auto;padding:3rem 1.5rem}
-h1{font-size:clamp(2.6rem,11vw,4.8rem);line-height:1.15;margin:0 0 .5rem}
-.btn{display:inline-block;margin:1.5rem 0 .5rem;padding:.9rem 2rem;background:var(--ink);color:var(--bg);border-radius:6px;font-weight:700;font-size:1.2rem;text-decoration:none}
-.btn:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
-section{background:var(--paper);border-radius:6px;padding:1rem 1.5rem;margin-top:2rem}
-h2{font-size:1.25rem;margin:.3rem 0}
-a{color:inherit}
+:root{color-scheme:light;--green:#103e32;--green2:#17604c;--gold:#e9bd4a;--cream:#f8f6ef;--ink:#19352c}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.75 "Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--cream);color:var(--ink)}a{color:inherit}a:focus-visible{outline:3px solid #e9bd4a;outline-offset:4px}header{background:var(--green);color:white}.nav{max-width:1050px;margin:auto;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:.08em}.nav a{font-size:.92rem;text-decoration:none;margin-left:14px}.ruler{height:22px;background-color:var(--gold);background-image:repeating-linear-gradient(90deg,var(--green) 0 2px,transparent 2px 50px),repeating-linear-gradient(90deg,var(--green) 0 1px,transparent 1px 10px);background-size:100% 19px,100% 10px;background-repeat:no-repeat}.hero{background:linear-gradient(135deg,#103e32,#17604c);color:white;text-align:center;padding:74px 20px 85px}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:.12em}.hero h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.2;margin:12px 0}.hero p{max-width:590px;margin:0 auto 24px;color:#e2eee8}.button{display:inline-block;background:var(--gold);color:#18362b;text-decoration:none;border-radius:12px;padding:13px 30px;font-size:1.15rem;font-weight:800;box-shadow:0 7px 0 #987c2e;transition:transform .15s}.button:hover{transform:translateY(-2px)}.small{font-size:.88rem;color:#dce7df;margin-top:22px!important}main{max-width:1020px;margin:auto;padding:46px 20px 60px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card,section{background:#fff;border:1px solid #e1e8df;border-radius:18px;box-shadow:0 7px 22px #103e3210}.card{padding:25px}.card .icon{font-size:2rem}h2{font-size:1.65rem;margin:0 0 12px}h3{margin:8px 0}.card p{margin:0;color:#4a6057}section{padding:30px;margin-top:26px}.video{display:block;width:100%;max-width:420px;margin:18px auto;border-radius:12px;background:#102a23}ol{padding-left:1.6rem}li{padding:5px 0}.note{background:#fff6d8;border-left:4px solid #d6a532;padding:12px 16px;border-radius:5px}.links{display:flex;gap:18px;flex-wrap:wrap}footer{background:var(--green);color:#e8eee9;text-align:center;padding:27px 15px;font-size:.92rem}footer a{color:var(--gold)}@media(max-width:680px){.grid{grid-template-columns:1fr}.nav{justify-content:center;text-align:center}.hero{padding:55px 20px 65px}section{padding:22px}.nav a{margin:0 7px}}
 </style>
 </head>
 <body>
+<header><div class="nav"><div class="brand">呂文斌工作室 <span style="color:#e9bd4a">｜ AI × Android × 健康科技</span></div><nav aria-label="主選單"><a href="#features">產品介紹</a><a href="#demo">操作示範</a><a href="#install">安裝教學</a></nav></div></header>
 <div class="ruler" aria-hidden="true"></div>
-<main>
-  <h1>距離量尺規</h1>
-  <p>Distance Measuring Ruler，適用於 Android 手機的量測 App。</p>
-  <a class="btn" href="https://github.com/owenlu888-boop/Distance-Measuring-Ruler/raw/main/app-debug.apk">下載 APK</a>
-  <p>僅支援 Android，iPhone 無法安裝。</p>
-
-  <section>
-    <h2>操作示範</h2>
-    <video controls playsinline preload="metadata" poster="poster.jpg" style="display:block;width:100%;max-width:320px;margin:1rem auto">
-      <source src="demo.mp4" type="video/mp4">
-      您的瀏覽器無法播放影片，請<a href="demo.mp4">下載影片</a>。
-    </video>
-  </section>
-
-  <section>
-    <h2>安裝步驟</h2>
-    <ol>
-      <li>用 Android 手機按「下載 APK」。</li>
-      <li>開啟下載好的 app-debug.apk。</li>
-      <li>若手機詢問，允許瀏覽器「安裝未知應用程式」。</li>
-      <li>按「安裝」。完成後可以關閉剛才的允許設定。</li>
-    </ol>
-    <p>這是測試版（debug），手機可能顯示安全警告。</p>
-  </section>
-
-  <p><a href="https://github.com/owenlu888-boop/Distance-Measuring-Ruler">GitHub 專案頁面</a>　<a href="https://github.com/owenlu888-boop/Distance-Measuring-Ruler/blob/main/LICENSE">授權條款</a></p>
-</main>
-</body>
-</html>
+<div class="hero"><div class="eyebrow">ANDROID APPLICATION</div><h1>距離量尺規</h1><p>Distance Measuring Ruler<br>由呂文斌工作室打造的 Android 量測工具。讓實用的小工具融入日常生活。</p><a class="button" href="https://github.com/owenlu888-boop/Distance-Measuring-Ruler/raw/main/app-debug.apk" download>⬇ 下載 Android APK</a><p class="small">僅適用 Android 手機｜目前提供測試版 APK</p></div>
+<main><div id="features" class="grid"><div class="card"><div class="icon" aria-hidden="true">📏</div><h3>量尺主題</h3><p>以距離量測為核心的實用工具。</p></div><div class="card"><div class="icon" aria-hidden="true">📱</div><h3>Android 專用</h3><p>提供 Android APK 安裝檔，iPhone 不適用。</p></div><div class="card"><div class="icon" aria-hidden="true">▶</div><h3>操作示範</h3><p>可透過示範影片了解 App 的使用方式。</p></div></div>
+<section id="demo"><h2>操作示範</h2><p>觀看影片，認識距離量尺規的操作方式。</p><video class="video" controls playsinline preload="metadata" poster="poster.jpg"><source src="demo.mp4" type="video/mp4">您的瀏覽器無法播放影片，請<a href="demo.mp4">下載示範影片</a>。</video><p style="font-size:.9rem">請將 <strong>demo.mp4</strong> 和 <strong>poster.jpg</strong> 放在與本網頁相同的資料夾；若尚未提供，影片可能無法播放。</p></section>
+<section id="install"><h2>Android 安裝教學</h2><ol><li>使用 Android 手機點選上方「下載 Android APK」。</li><li>開啟下載完成的 <strong>app-debug.apk</strong>。</li><li>若系統提示，請確認檔案來源可信，再依畫面指示允許此來源安裝應用程式。</li><li>點選「安裝」，完成後建議關閉該來源的未知應用程式安裝權限。</li></ol><p class="note">提醒：目前是 debug 測試版，系統可能顯示安全提醒。請先確認下載來源與檔案安全性，不要略過無法確認原因的安全警告。</p></section>
+<section><h2>專案資訊</h2><p>歡迎查看原始專案與授權資訊。</p><div class="links"><a href="https://github.com/owenlu888-boop/Distance-Measuring-Ruler" target="_blank" rel="noopener noreferrer">GitHub 專案頁面 ↗</a><a href="https://github.com/owenlu888-boop/Distance-Measuring-Ruler/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">授權條款 ↗</a></div></section></main>
+<footer><strong>呂文斌工作室</strong><br>AI × Android × 健康科技<br>用科技實現想法，讓作品走進生活。</footer>
+</body></html>
